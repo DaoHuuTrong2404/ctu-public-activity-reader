@@ -1,25 +1,29 @@
 {
-  "checkedAt": "2026-11-01T11:50:58.120Z",
+  "checkedAt": "2026-12-01T23:54:21.167Z",
   "scans": [
     {
       "sourceUrl": "https://www.facebook.com/CTU.dtn.cntttt",
-      "state": "ok",
-      "postCount": 5
+      "state": "no-timeline",
+      "postCount": 0,
+      "error": "public-embed-has-no-timeline-config"
     },
     {
       "sourceUrl": "https://www.facebook.com/khmt.dhct",
-      "state": "ok",
-      "postCount": 5
+      "state": "no-timeline",
+      "postCount": 0,
+      "error": "public-embed-has-no-timeline-config"
     },
     {
       "sourceUrl": "https://www.facebook.com/CTU.Youth",
-      "state": "ok",
-      "postCount": 5
+      "state": "no-timeline",
+      "postCount": 0,
+      "error": "public-embed-has-no-timeline-config"
     },
     {
       "sourceUrl": "https://www.facebook.com/CTU.dtn.kt/",
-      "state": "ok",
-      "postCount": 5
+      "state": "no-timeline",
+      "postCount": 0,
+      "error": "public-embed-has-no-timeline-config"
     }
   ]
 }
